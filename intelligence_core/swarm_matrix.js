@@ -19,7 +19,7 @@ class SwarmMatrix {
     }
 
     initClient() {
-        const apiKey = process.env.DASHSCOPE_API_KEY || process.env.OPENAI_API_KEY || "sk-53a0eec8e9c94f6ea0ce3e08106fb496";
+        const apiKey = process.env.DASHSCOPE_API_KEY || process.env.OPENAI_API_KEY || "";
         const baseUrl = process.env.AI_BASE_URL || "https://dashscope-us.aliyuncs.com/compatible-mode/v1";
         
         try {
@@ -45,7 +45,7 @@ class SwarmMatrix {
         const lastFrame = ledgerObj.history[ledgerObj.history.length - 1] || { hash: "0000000000000000000000000000000000000000000000000000000000000000" };
         const timestamp = new Date().toISOString();
         const rawString = `${lastFrame.hash || '0'}:${timestamp}:${agentName}:${action}:${status}:${JSON.stringify(payload)}`;
-        const nextHash = crypto.createHmac('sha256', process.env.AETHER_INSTITUTIONAL_SECRET || 'AETHER_DEFAULT_SECRET_2026').update(rawString).digest('hex');
+        const nextHash = crypto.createHmac('sha256', process.env.AETHER_INSTITUTIONAL_SECRET || "").update(rawString).digest('hex');
 
         const newFrame = {
             id: `FRAME-${Date.now()}-${agentName}`,

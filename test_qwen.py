@@ -2,7 +2,7 @@ import os
 from openai import OpenAI
 import sys
 
-api_key = "sk-53a0eec8e9c94f6ea0ce3e08106fb496"
+api_key = os.environ.get("DASHSCOPE_API_KEY", "")
 regions = [
     "https://dashscope-us.aliyuncs.com/compatible-mode/v1",
     "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
