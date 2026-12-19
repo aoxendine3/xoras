@@ -16,9 +16,5 @@ inputs:
     default: 'xoras.config.json'
 
 runs:
-  using: 'node20'
+  using: 'node24'
   main: 'dist/index.js'
-
-permissions:
-  id-token: write
-  contents: read
