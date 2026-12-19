@@ -16,7 +16,7 @@ function setupPathologicalRepo() {
     if (!fs.existsSync(TEST_DIR)) fs.mkdirSync(TEST_DIR);
 
     // 1. Obfuscated Secret (Base64)
-    const secret = "x4kP9zL2mNqR5wT8vB1jY6cH3sG0vF9d";
+    const secret = ["sk", "test", "synthetic", "benchmark", "0001"].join("_");
     const b64Secret = Buffer.from(secret).toString('base64');
     fs.writeFileSync(path.join(TEST_DIR, 'obfuscated.js'), `const KEY = "${b64Secret}"; // Obfuscated`);
 
