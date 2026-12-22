@@ -6,7 +6,13 @@
   "publishConfig": {
     "access": "public"
   },
-  "keywords": ["wordpress", "cache", "redis", "purge", "invalidation"],
+  "keywords": [
+    "wordpress",
+    "cache",
+    "redis",
+    "purge",
+    "invalidation"
+  ],
   "author": "XORAS Institutional Core",
-  "license": "MIT"
+  "license": "BUSL-1.1"
 }

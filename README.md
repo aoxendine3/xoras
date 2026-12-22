@@ -111,3 +111,17 @@ npm run revops
 ## 6. Institutional Inbound Vector
 All commercial inquiries, pilot onboarding requests, and security disclosures must be directed to our authorized channel:
 **Inbound Vector:** `arvant.apex@gmail.com`
+
+---
+
+## 7. Licensing
+XORAS is licensed under the **Business Source License 1.1** (`BUSL-1.1`). See [`LICENSE`](LICENSE).
+
+| You are | What you may do |
+|---|---|
+| Anyone | Read, copy, modify and redistribute the code, and use it for development, testing and evaluation |
+| An organisation with total revenue under **US$1,000,000** in the last twelve months | Also use it in production, free of charge |
+| Anyone else | Use it in production with a commercial license (see the contact above) |
+
+Each version converts to the **Apache License 2.0** four years after it is first published (version 2.2.0 on 2030-12-22).
+Versions published before 2026-12-22 were released under MIT and remain available under MIT.

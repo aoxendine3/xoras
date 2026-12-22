@@ -6,7 +6,13 @@
   "publishConfig": {
     "access": "public"
   },
-  "keywords": ["wordpress", "jwt", "auth", "rest-api", "security"],
+  "keywords": [
+    "wordpress",
+    "jwt",
+    "auth",
+    "rest-api",
+    "security"
+  ],
   "author": "XORAS Institutional Core",
-  "license": "MIT"
+  "license": "BUSL-1.1"
 }

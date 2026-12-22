@@ -6,7 +6,15 @@
   "publishConfig": {
     "access": "public"
   },
-  "keywords": ["webhook", "bridge", "hmac", "github", "wordpress", "stripe", "security"],
+  "keywords": [
+    "webhook",
+    "bridge",
+    "hmac",
+    "github",
+    "wordpress",
+    "stripe",
+    "security"
+  ],
   "author": "XORAS Institutional Core",
-  "license": "MIT"
+  "license": "BUSL-1.1"
 }

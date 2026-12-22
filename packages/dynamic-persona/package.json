@@ -6,7 +6,12 @@
   "publishConfig": {
     "access": "public"
   },
-  "keywords": ["persona", "governance", "communication", "state-machine"],
+  "keywords": [
+    "persona",
+    "governance",
+    "communication",
+    "state-machine"
+  ],
   "author": "XORAS Institutional Core",
-  "license": "MIT"
+  "license": "BUSL-1.1"
 }

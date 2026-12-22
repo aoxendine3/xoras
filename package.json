@@ -25,5 +25,5 @@
     "openai": "^7.80.0",
     "puppeteer-core": "^26.3.0"
   },
-  "license": "MIT"
+  "license": "BUSL-1.1"
 }
