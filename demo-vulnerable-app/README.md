@@ -28,7 +28,7 @@ It operates in **Dual Mode**, demonstrating both the **Vulnerable Baseline** (si
 |---|---|---|---|
 | **1. Performance** | Inefficient full-table scan + blocking CPU spin loop (~150ms latency) | Indexed B-Tree search with prepared statements (<1.2ms latency) | **Remediated** (99.2% latency drop) |
 | **2. Security** | Hardcoded AWS credentials in `aws-config.js` | Zero-secret environment injection via `process.env` | **Remediated** (0 secrets exposed) |
-| **3. Architecture** | Bloated dependencies (`lodash`, `moment`, `request`) | Standard Node.js built-ins & lean runtime | **Remediated** (Zero bloat warnings) |
+| **3. Architecture** | Bloated dependencies (`lodash`, `moment`, `@cypress/request`) | Standard Node.js built-ins & lean runtime | **Remediated** (Zero bloat warnings) |
 | **4. Governance** | Missing HTTP security headers | Full OWASP defense headers (`HSTS`, `CSP`, `nosniff`, `DENY`) | **Remediated** (Fail-closed baseline) |
 
 ---
