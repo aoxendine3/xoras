@@ -19,3 +19,6 @@ client_secret*.json
 *.key
 *credentials*.json
 core/sandbox/hsm_private_keys.json
+
+# Local-only outreach output (contains personal data; never commit)
+AETHER_OUTREACH/

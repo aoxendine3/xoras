@@ -35,6 +35,8 @@ async function proveSovereignty() {
 
         // Write directly to Anthony's JSON template to prove write access
         const targetPath = path.join(__dirname, '../../AETHER_OUTREACH/target_list_v1.json');
+        // Local-only output: AETHER_OUTREACH/ is gitignored and never published.
+        fs.mkdirSync(path.dirname(targetPath), { recursive: true });
         fs.writeFileSync(targetPath, JSON.stringify(targets, null, 2));
         console.log(`\n[AETHER] Data securely written to local target_list_v1.json.`);
 
