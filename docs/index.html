@@ -3,56 +3,122 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>XORAS Systems: apps and tools by Anthony Oxendine</title>
-<meta name="description" content="Apps and developer tools by Anthony Oxendine: a private tutor, a Bible study app, a video maker for shops, and security tools for code and AI agents.">
+<title>XORAS Systems: the path so far, by Anthony Oxendine</title>
+<meta name="description" content="The apps and tools Anthony Oxendine has built, in the order he built them: a private tutor, a Bible study app, a video maker for shops, and security tools for code.">
 <link rel="canonical" href="https://aoxendine3.github.io/xoras/">
-<meta property="og:title" content="XORAS Systems: apps and tools by Anthony Oxendine">
-<meta property="og:description" content="A private tutor, a Bible study app, a video maker for shops, and security tools for code and AI agents.">
+<meta property="og:title" content="XORAS Systems: the path so far">
+<meta property="og:description" content="The apps and tools Anthony Oxendine has built, in the order he built them: a private tutor, a Bible study app, a video maker for shops, and security tools for code.">
+<meta property="og:image" content="https://aoxendine3.github.io/xoras/img/night.jpg">
 <meta property="og:url" content="https://aoxendine3.github.io/xoras/">
 <meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b0b0d;--panel:#141518;--line:#2a2c34;--tx:#f2f1ed;--dim:#b4b5bd;--gold:#d4af37;color-scheme:dark}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 Inter,system-ui,sans-serif}
-h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.15;margin:0;text-wrap:balance}
-p{margin:0}a{color:var(--gold)}
-a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 24px;padding-top:22px;padding-bottom:22px}
-.logo{font:700 20px Outfit,sans-serif;letter-spacing:.04em;color:var(--tx);text-decoration:none}.logo b{color:var(--gold)}
-nav{display:flex;gap:4px 22px;flex-wrap:wrap}nav a{color:var(--dim);text-decoration:none;padding:6px 0}nav a:hover{color:var(--gold)}
-.hero{padding:72px 24px 64px}.hero h1{font-size:clamp(36px,6vw,64px);max-width:15ch}
-.hero p{color:var(--dim);font-size:19px;max-width:58ch;margin-top:20px}
-section{padding:48px 0;border-top:1px solid var(--line)}h2{font-size:32px}.lead{color:var(--dim);margin:8px 0 28px}
-.grid{display:grid;gap:20px;grid-template-columns:repeat(3,1fr)}.grid.two{grid-template-columns:repeat(2,1fr)}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.shot{display:block;position:relative;flex-shrink:0;aspect-ratio:1200/630;background:#08080a}.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%}
-.body{padding:22px;display:flex;flex-direction:column;flex:1}
-.tag{color:var(--gold);font-size:14px;font-weight:500;margin-bottom:6px}.card h3{font-size:23px}
-.desc{color:var(--dim);margin-top:10px}.note{color:var(--dim);font-size:14px;margin-top:12px}
-.btns{display:flex;flex-wrap:wrap;gap:10px}.card .btns{margin-top:auto;padding-top:20px}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid #4a4c56;border-radius:9px;color:var(--tx);text-decoration:none;font-size:15px;font-weight:600}
-.btn:hover{border-color:var(--gold);color:var(--gold)}.btn.pri{background:var(--gold);border-color:var(--gold);color:#14110a}.btn.pri:hover{background:#e6c558;color:#14110a}
-ul{list-style:none;margin:0;padding:0}li{display:flex;justify-content:space-between;align-items:center;gap:16px 32px;padding:18px 0;border-top:1px solid var(--line)}
-li h3{font-size:19px}li p{color:var(--dim);max-width:62ch}li .btns{flex-shrink:0}
-footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--dim)}
+:root{color-scheme:dark;--ink:#2a1733;--lamp:#ffd48a;--text:#fff6ea}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:#1b1433;color:var(--text);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,50px)}p{margin:0}a{color:inherit}svg{display:block}
+a:focus-visible{outline:3px solid var(--lamp);outline-offset:3px;border-radius:8px}
+.in{max-width:1160px;margin:auto;padding-inline:clamp(20px,5vw,48px)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btns a{display:inline-flex;align-items:center;min-height:46px;padding:8px 20px;border-radius:99px;border:1.5px solid currentColor;font-weight:600;font-size:16px;text-decoration:none}
+.btns a.go{background:var(--lamp);border-color:var(--lamp);color:var(--ink)}.btns a:hover{background:#fff;border-color:#fff;color:var(--ink)}
+.band{display:block;width:100%;height:clamp(260px,46vw,720px);object-fit:cover}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
-@media(max-width:680px){.grid,.grid.two{grid-template-columns:1fr}.hero{padding:44px 24px}li{flex-direction:column;align-items:flex-start}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><a class="logo" href="#top"><b>XORAS</b> SYSTEMS</a><nav aria-label="Main"><a href="#apps">Apps</a><a href="#tools">Developer tools</a><a href="#research">Research</a><a href="#contact">Contact</a></nav></div></header>
-<main id="top">
-<div class="wrap hero"><h1>Apps and tools that run on your own computer.</h1><p>I’m Anthony Oxendine, the founder of XORAS Systems. I build apps for learning, Bible study and small shops, plus security tools for people who write code with AI.</p></div>
-<section id="apps"><div class="wrap"><h2>Apps</h2><p class="lead">Ready to download today.</p><div class="grid"><article class="card"><a class="shot" href="https://aoxendine3.github.io/Lampwise/" tabindex="-1" aria-hidden="true"><img src="https://aoxendine3.github.io/Lampwise/assets/screens/sophia-teaching.webp" alt="" loading="lazy"></a><div class="body"><p class="tag">Private tutor · 7-day free trial</p><h3>Lampwise</h3><p class="desc">Sophia, your tutor, teaches 60 subjects from GED and high school through university level. It runs on your own computer, so your work stays yours.</p><p class="note">Mac and Windows. App source is private.</p><div class="btns"><a class="btn pri" href="https://github.com/aoxendine3/Lampwise/releases/latest">Get it here<span class="sr"> – Lampwise</span></a><a class="btn" href="https://aoxendine3.github.io/Lampwise/">Visit the page<span class="sr"> – Lampwise</span></a><a class="btn" href="https://github.com/aoxendine3/Lampwise">GitHub<span class="sr"> – Lampwise</span></a></div></div></article><article class="card"><a class="shot" href="https://aoxendine3.github.io/bible-truth-told-with-wonder/" tabindex="-1" aria-hidden="true"><img src="https://aoxendine3.github.io/bible-truth-told-with-wonder/assets/bible-truth-hero.svg" alt="" loading="lazy"></a><div class="body"><p class="tag">Bible study · Free</p><h3>Bible Truth Told With Wonder</h3><p class="desc">Read and compare open Bible translations side by side, and explore the history, archaeology and manuscripts behind them.</p><p class="note">Mac, Windows, Android, iPhone and iPad. App source is private.</p><div class="btns"><a class="btn pri" href="https://aoxendine3.github.io/bible-truth-told-with-wonder/#downloads">Get it here<span class="sr"> – Bible Truth Told With Wonder</span></a><a class="btn" href="https://aoxendine3.github.io/bible-truth-told-with-wonder/">Visit the page<span class="sr"> – Bible Truth Told With Wonder</span></a><a class="btn" href="https://github.com/aoxendine3/bible-truth-told-with-wonder">GitHub<span class="sr"> – Bible Truth Told With Wonder</span></a></div></div></article><article class="card"><a class="shot" href="https://aoxendine3.github.io/sophia-creator-studio/" tabindex="-1" aria-hidden="true"><img src="https://aoxendine3.github.io/sophia-creator-studio/assets/sample-poster.jpg" alt="" loading="lazy"></a><div class="body"><p class="tag">For shops and makers · 7-day free trial</p><h3>Lampwise Creator Studio</h3><p class="desc">Turn a few product photos into a voiced vertical video, and write captions and emails in your shop’s voice, all on your own computer.</p><p class="note">Mac and Windows. App source is private.</p><div class="btns"><a class="btn pri" href="https://github.com/aoxendine3/sophia-creator-studio/releases/latest">Get it here<span class="sr"> – Lampwise Creator Studio</span></a><a class="btn" href="https://aoxendine3.github.io/sophia-creator-studio/">Visit the page<span class="sr"> – Lampwise Creator Studio</span></a><a class="btn" href="https://github.com/aoxendine3/sophia-creator-studio">GitHub<span class="sr"> – Lampwise Creator Studio</span></a></div></div></article></div></div></section>
-<section id="tools"><div class="wrap"><h2>Developer tools</h2><p class="lead">For checking code and keeping AI agents honest.</p><div class="grid two"><article class="card"><div class="body"><p class="tag">Security scanner · Free, open source</p><h3>XORAS Sentry</h3><p class="desc">Checks your code for leaked secrets, risky packages, unsafe GitHub workflows and tampered agent skill files before you ship.</p><div class="btns"><a class="btn pri" href="https://www.npmjs.com/package/xoras-sentry">Get it on npm<span class="sr"> – XORAS Sentry</span></a><a class="btn" href="https://aoxendine3.github.io/xoras-sentry/">Visit the page<span class="sr"> – XORAS Sentry</span></a><a class="btn" href="https://github.com/aoxendine3/xoras-sentry">GitHub<span class="sr"> – XORAS Sentry</span></a></div></div></article><article class="card"><div class="body"><p class="tag">Coming soon</p><h3>XORAS Sentry Team</h3><p class="desc">A separate, larger platform for security teams: secret scanning, team policies and signed audit reports in one place, on your own hardware.</p><p class="note">In private preview. Source is private.</p><div class="btns"><a class="btn" href="https://aoxendine3.github.io/xoras-sentry-team-site/">Visit the page<span class="sr"> – XORAS Sentry Team</span></a><a class="btn" href="https://github.com/aoxendine3/xoras-sentry-team-site">GitHub<span class="sr"> – XORAS Sentry Team</span></a></div></div></article><article class="card"><div class="body"><p class="tag">Python toolkit · Beta</p><h3>XORAS Agent Framework</h3><p class="desc">Scan code written by AI agents before you run it, and keep a signed record of what each agent did.</p><div class="btns"><a class="btn pri" href="https://pypi.org/project/xoras-agent-framework/">Get it on PyPI<span class="sr"> – XORAS Agent Framework</span></a><a class="btn" href="https://github.com/aoxendine3/xoras-agent-framework">GitHub<span class="sr"> – XORAS Agent Framework</span></a></div></div></article><article class="card"><div class="body"><p class="tag">In private development</p><h3>HyperForge AutoResearch</h3><p class="desc">A research engine that suggests changes to its own code, tests each one, and keeps only what measurably helps.</p><p class="note">Public description only. Source is private.</p><div class="btns"><a class="btn" href="https://github.com/aoxendine3/hyperforge-demo">GitHub<span class="sr"> – HyperForge AutoResearch</span></a></div></div></article></div></div></section>
-<section id="research"><div class="wrap"><h2>Research and earlier work</h2><p class="lead">Ideas, papers and experiments behind the products.</p><ul><li><div><h3>MARS</h3><p>Checking an AI agent’s work with an independent reviewer instead of letting it grade itself.</p></div><div class="btns"><a class="btn" href="https://aoxendine3.github.io/mars/">Visit the page<span class="sr"> – MARS</span></a><a class="btn" href="https://github.com/aoxendine3/mars">GitHub<span class="sr"> – MARS</span></a></div></li><li><div><h3>MTPO</h3><p>Letting many AI agents work at once without overwriting each other, with a way to undo mistakes.</p></div><div class="btns"><a class="btn" href="https://aoxendine3.github.io/mtpo/">Visit the page<span class="sr"> – MTPO</span></a><a class="btn" href="https://github.com/aoxendine3/mtpo">GitHub<span class="sr"> – MTPO</span></a></div></li><li><div><h3>REASONS</h3><p>Recording why an AI agent made each decision, so it can be traced later.</p></div><div class="btns"><a class="btn" href="https://aoxendine3.github.io/reasons/">Visit the page<span class="sr"> – REASONS</span></a><a class="btn" href="https://github.com/aoxendine3/reasons">GitHub<span class="sr"> – REASONS</span></a></div></li><li><div><h3>HexCell for Gemma 4</h3><p>Paper submission on shared memory for groups of AI agents.</p></div><div class="btns"><a class="btn" href="https://github.com/aoxendine3/gemma_developer_agent_paper_submission">GitHub<span class="sr"> – HexCell for Gemma 4</span></a></div></li><li><div><h3>Context decay benchmark</h3><p>Measures how well AI models remember details over a long conversation.</p></div><div class="btns"><a class="btn" href="https://github.com/aoxendine3/kaggle-benchmark-assets">GitHub<span class="sr"> – Context decay benchmark</span></a></div></li><li><div><h3>Galaxy rotation study</h3><p>Code and data to reproduce a dark-matter fit for the galaxy NGC 2403.</p></div><div class="btns"><a class="btn" href="https://github.com/aoxendine3/galaxy-rotation-reproducibility">GitHub<span class="sr"> – Galaxy rotation study</span></a></div></li><li><div><h3>Integrity Sentry Core</h3><p>An earlier credential and configuration scanner.</p></div><div class="btns"><a class="btn" href="https://github.com/aoxendine3/integrity-sentry-core">GitHub<span class="sr"> – Integrity Sentry Core</span></a></div></li></ul></div></section>
+<style>
+.hero{position:relative;min-height:min(100vh,900px);display:flex;flex-direction:column;overflow:hidden;background:#1b1433}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 100%}.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#120c22b8,#120c2240 48%,transparent 70%),linear-gradient(transparent 78%,#1d1420)}.hero header,.hero .say{z-index:1}
+.hero header{position:relative;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 24px;padding-block:22px;width:100%}
+.hero header a{text-decoration:none;font-weight:600;padding:8px 0}.hero nav{display:flex;flex-wrap:wrap;gap:0 20px}.hero nav a{white-space:nowrap}
+.hero .say{position:relative;padding-block:clamp(36px,9vh,110px) 260px;width:100%}
+h1{font-size:clamp(40px,6.4vw,76px);max-width:13ch}@media(max-width:600px){.hero nav{gap:0 15px;font-size:15px}.hero{min-height:min(100vh,800px)}}.say p{font-size:19px;max-width:46ch;margin-top:22px}
+</style>
+<style>@media(max-width:700px){.hero>img{top:auto;bottom:0;object-position:66% 100%;height:56%;-webkit-mask-image:linear-gradient(transparent,#000 38%);mask-image:linear-gradient(transparent,#000 38%)}.hero{background:#1c1433;min-height:940px}.hero .say{padding-bottom:430px}.hero::after{background:linear-gradient(#1c1433 30%,#1c143300 62%,transparent 80%,#1d1420)}.term pre{font-size:12px;padding:20px 16px}}</style>
+<div class="hero">
+<img src="img/night.jpg" alt="A dirt road lined with glowing lamp posts winds into misty hills under a starry sky" width="2200" height="1300" fetchpriority="high">
+<header class="in"><a href="#top" id="top">XORAS Systems</a><nav aria-label="Main"><a href="#path">The path</a><a href="#values">Values</a><a href="#all">Everything</a><a href="#hello">Say hello</a></nav></header>
+<div class="say in"><h1>I taught myself to build. This is the path so far.</h1><p>I’m Anthony Oxendine, based in Greensboro, North Carolina. Walk with me and you’ll see what I’ve made, in the order I made it.</p></div>
+</div>
+
+<style>
+.ch{position:relative;padding-block:clamp(64px,9vw,120px)}.ch .in{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,7vw,110px);align-items:center}
+.ch .in{grid-template-columns:1.25fr 1fr}.ch.r .in{grid-template-columns:1fr 1.25fr}.ch.r .art{order:2}
+figure{margin:0}figcaption{font-size:14.5px;opacity:.85;margin-top:14px}
+.shot img,.phone video,.term pre{display:block;border-radius:14px;box-shadow:0 0 0 1px #ffffff1c,0 30px 70px #0009,0 0 110px #ffb8602e}.shot img{width:100%;height:auto}
+.phone{max-width:300px;margin:auto}.phone video{width:100%;aspect-ratio:9/16;border-radius:30px;background:#e8dac2}
+.term pre{margin:0;background:#0e0a17;color:#e9e2f2;padding:26px;font:15px/1.7 ui-monospace,Menlo,Consolas,monospace;overflow-x:auto}.term .c{color:#a99fbd}.term b{color:var(--lamp);font-weight:400}.term i{color:#ff9d86;font-style:normal}
+.chart h3{font-size:28px;margin-bottom:22px}.chart p{font-weight:600;margin:20px 0 8px}.bar{display:grid;grid-template-columns:9.5em 1fr 3.2em;gap:14px;align-items:center;margin:9px 0}.bar div{background:#ffffff1f;height:22px;border-radius:5px}.bar i{display:block;height:100%;background:#b98aa6;border-radius:5px}.bar i.g{background:var(--lamp)}.bar b{text-align:right}
+.when{color:var(--lamp);font-weight:600;margin-bottom:12px}.ch .txt>p:not(.when){margin-top:18px;max-width:48ch}.fine{font-size:15px;opacity:.88}
+@media(max-width:760px){.ch .in,.ch.r .in{grid-template-columns:1fr}.ch.r .art{order:0}.phone{margin:0;max-width:240px}.bar{grid-template-columns:1fr 3.2em}.bar span{grid-column:1/-1}}
+</style>
+<main id="path">
+<section class="ch" style="background:linear-gradient(#1d1420,#2a1a2e)">
+<div class="in"><div class="art"><figure class="term"><pre><span class="c">$ npx xoras-sentry . --secrets-only</span>
+
+HIGH: Secrets &amp; Boundary Leaks (5)
+  File: a.js:1 <b>[AWS]</b>
+  File: b.py:2 <b>[GitHub_PAT]</b>
+  File: c.js:1 <b>[Stripe]</b>
+  File: d.py:1 <b>[Slack]</b>
+  File: d.py:2 <b>[POTENTIAL_HIGH_ENTROPY_SECRET]</b>
+
+Result: <i>FAILED</i> (5 issue(s) found)</pre><figcaption>A real run of Sentry 2.0.0 on five planted fake keys.</figcaption></figure></div>
+<div class="txt"><p class="when">May 2026</p><h2>It started with keeping secrets safe</h2><p>My first public project looked for passwords and keys left behind in code by accident. I kept at it, and in December it became XORAS Sentry 2.0: a free scanner that checks your code before you share it.</p><div class="btns"><a class="go" href="https://www.npmjs.com/package/xoras-sentry">Get Sentry</a><a href="https://aoxendine3.github.io/xoras-sentry/">Visit the page<span class="sr"> for Sentry</span></a><a href="https://github.com/aoxendine3/xoras-sentry">GitHub<span class="sr"> for Sentry</span></a></div></div></div></section>
+
+<section class="ch r" style="background:linear-gradient(#2a1a2e,#3a2438)">
+<div class="in"><div class="art"><figure class="chart"><h3>Details remembered after 20 turns</h3><p>Llama 3.2 3B</p><div class="bar"><span>On its own</span><div><i class="" style="width:95%"></i></div><b>95%</b></div><div class="bar"><span>With a memory index</span><div><i class="g" style="width:100%"></i></div><b>100%</b></div><p>Qwen 2.5 Coder 7B</p><div class="bar"><span>On its own</span><div><i class="" style="width:90%"></i></div><b>90%</b></div><div class="bar"><span>With a memory index</span><div><i class="g" style="width:100%"></i></div><b>100%</b></div><figcaption>From my own small test: 20 facts, two models, one computer.</figcaption></figure></div>
+<div class="txt"><p class="when">October 2026</p><h2>Then came the questions</h2><p>Why does AI forget? Who checks its work? I started studying both in public: measuring how much AI models remember over a long conversation, and working on ways for one to check another instead of grading itself.</p><div class="btns"><a class="go" href="https://aoxendine3.github.io/mars/">See MARS</a><a href="https://github.com/aoxendine3/kaggle-benchmark-assets">Memory benchmark</a><a href="#all">All research</a></div></div></div></section>
+
+<img class="band" src="img/first-light.jpg" alt="Further along, the road crosses a misty valley as the sky begins to lighten" width="2000" height="860">
+
+<section class="ch" style="background:linear-gradient(#4a2f3c,#4d2f3d)">
+<div class="in"><div class="art"><figure class="shot"><img src="img/lampwise.jpg" alt="Lampwise: Sophia explaining fractions one step at a time" width="1211" height="908"><figcaption>Sophia teaching fractions in Lampwise.</figcaption></figure></div>
+<div class="txt"><p class="when">December 2026</p><h2>A tutor who meets you where you are</h2><p>Lampwise is a private tutor named Sophia. She teaches a wide range of subjects, from the GED and high school up through university level. It runs on your own computer, and your work stays with you.</p><p class="fine">Mac and Windows. Free for 7 days. The app’s source is private.</p><div class="btns"><a class="go" href="https://github.com/aoxendine3/Lampwise/releases/latest">Get Lampwise</a><a href="https://aoxendine3.github.io/Lampwise/">Visit the page<span class="sr"> for Lampwise</span></a><a href="https://github.com/aoxendine3/Lampwise">GitHub<span class="sr"> for Lampwise</span></a></div></div></div></section>
+
+<section class="ch r" style="background:linear-gradient(#4d2f3d,#583641)">
+<div class="in"><div class="art"><figure class="shot"><img src="img/bible.jpg" alt="The Bible app open to the Gospel of John, chapter 1, on a parchment page" width="1612" height="1040"><figcaption>John 1 in the Bible reader.</figcaption></figure></div>
+<div class="txt"><p class="when">December 2026</p><h2>Scripture, with room to wonder</h2><p>Bible Truth Told With Wonder lets you read translations side by side and explore the history, archaeology and manuscripts behind them. Where scholars disagree, it shows you both sides.</p><p class="fine">Free on Mac, Windows, Android, iPhone and iPad. Support is optional and unlocks nothing extra. The app’s source is private.</p><div class="btns"><a class="go" href="https://aoxendine3.github.io/bible-truth-told-with-wonder/#downloads">Get the Bible app</a><a href="https://aoxendine3.github.io/bible-truth-told-with-wonder/">Visit the page<span class="sr"> for the Bible app</span></a><a href="https://github.com/aoxendine3/bible-truth-told-with-wonder">GitHub<span class="sr"> for the Bible app</span></a></div></div></div></section>
+
+<section class="ch" style="background:linear-gradient(#583641,#6b4549)">
+<div class="in"><div class="art"><figure class="phone"><video src="img/studio.mp4" poster="img/studio.jpg" controls muted loop playsinline preload="none" aria-label="Sample product video made by Creator Studio"></video><figcaption>A sample video made in the studio.</figcaption></figure></div>
+<div class="txt"><p class="when">December 2026</p><h2>A hand for the small shop</h2><p>Lampwise Creator Studio turns a few product photos into a video with a voice and captions, ready for your phone screen. It helps write your posts and emails too, with no fee for each video.</p><p class="fine">Mac and Windows. Free for 7 days. The app’s source is private.</p><div class="btns"><a class="go" href="https://github.com/aoxendine3/sophia-creator-studio/releases/latest">Get Creator Studio</a><a href="https://aoxendine3.github.io/sophia-creator-studio/">Visit the page<span class="sr"> for Creator Studio</span></a><a href="https://github.com/aoxendine3/sophia-creator-studio">GitHub<span class="sr"> for Creator Studio</span></a></div></div></div></section>
+
+<img class="band" src="img/sunrise.jpg" alt="Morning: the lamps are fading and the road leads toward the sunrise" width="2000" height="1050">
+
+<style>
+.day{background:#fff1d8;color:var(--ink);padding-block:clamp(56px,7vw,100px)}
+.day .btns a.go{background:var(--ink);border-color:var(--ink);color:#fff6ea}.day .btns a:hover{background:#8b3d52;border-color:#8b3d52;color:#fff}.day a:focus-visible{outline-color:#8b3d52}
+.next{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,6vw,90px)}.next p{margin-top:16px;max-width:52ch}.next h3{font-size:28px}
+.all{background:#ffe3bf}.all ul{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(28px,6vw,90px)}
+.all li{padding:18px 0;border-top:1.5px solid #d9a880}.all h3{font-size:23px}.all li p{margin:6px 0 4px}.all li a{display:inline-block;padding:9px 0;margin-right:22px;font-weight:600;text-underline-offset:4px}
+footer{background:#8b3d52;color:#fff6ea;padding-block:56px 48px}footer p{margin-top:14px}
+@media(max-width:760px){.next,.all ul{grid-template-columns:1fr}}
+</style>
+<style>.val{background:#e7c79d;color:var(--ink)}.val dl{display:grid;grid-template-columns:repeat(4,1fr);gap:28px clamp(20px,3vw,44px);margin:36px 0 0}.val dt{font:500 28px/1.1 Newsreader,Georgia,serif;margin-bottom:10px}.val dd{margin:0}@media(max-width:900px){.val dl{grid-template-columns:1fr 1fr}}@media(max-width:520px){.val dl{grid-template-columns:1fr}}</style>
+<section class="day val" id="values"><div class="in"><h2>What I build by</h2><dl><div><dt>Truth</dt><dd>Say what a thing does, and say what it can’t do. A second check beats a confident guess.</dd></div><div><dt>Security</dt><dd>Your secrets and your work deserve protecting, whether you’re one person or a whole team.</dd></div><div><dt>Ownership</dt><dd>Your computer, your files, your choice. The apps run with you, not around you.</dd></div><div><dt>Integrity</dt><dd>Do it right when nobody’s looking, and fix it in the open when it’s wrong.</dd></div></dl></div></section>
+<section class="day"><div class="in next"><div><h2>And the path keeps going</h2><p>XORAS Sentry Team is next. It’s a separate, larger platform that brings secret scanning, team rules and signed reports into one place, on a company’s own computers. It’s in private preview now.</p><div class="btns"><a class="go" href="https://aoxendine3.github.io/xoras-sentry-team-site/">See Sentry Team</a><a href="https://github.com/aoxendine3/xoras-sentry-team-site">GitHub<span class="sr"> for Sentry Team</span></a></div></div>
+<div><h3>Tools should serve you</h3><p>Some of my code is open and some is private. Each project here tells you which. If something is free, a trial, or still being built, I say so.</p></div></div></section>
+<section class="day all" id="all"><div class="in"><h2>Everything else along the way</h2><ul id="list"></ul></div></section>
 </main>
-<footer id="contact"><div class="wrap"><p>Questions? Email <a href="mailto:xoras.systems@gmail.com">xoras.systems@gmail.com</a> or find me on <a href="https://github.com/aoxendine3">GitHub</a>.</p><p>© 2026 XORAS Systems LLC</p></div></footer>
+<footer id="hello"><div class="in"><h2>Say hello</h2><p>Write to <a href="mailto:xoras.systems@gmail.com">xoras.systems@gmail.com</a>, or find me on <a href="https://github.com/aoxendine3">GitHub</a>.</p><p>© 2026 XORAS Systems LLC</p></div></footer>
+<script>
+{const p='https://aoxendine3.github.io/',g='https://github.com/aoxendine3/';
+const rows=[
+['XORAS Agent Framework','A free Python toolkit, in beta. Check code written by AI agents before you run it.',[['Get it','https://pypi.org/project/xoras-agent-framework/'],['GitHub',g+'xoras-agent-framework']]],
+['HyperForge AutoResearch','A research engine that tests its own ideas and keeps what works. In development, and the source is private.',[['GitHub',g+'hyperforge-demo']]],
+['MARS','Having AI work checked by an independent reviewer.',[['Visit the page',p+'mars/'],['GitHub',g+'mars']]],
+['MTPO','Helping many AI agents work together without undoing each other.',[['Visit the page',p+'mtpo/'],['GitHub',g+'mtpo']]],
+['REASONS','Keeping a record of why an AI agent made each choice.',[['Visit the page',p+'reasons/'],['GitHub',g+'reasons']]],
+['HexCell for Gemma 4','A paper submission on shared memory for groups of AI agents.',[['GitHub',g+'gemma_developer_agent_paper_submission']]],
+['Context decay benchmark','How well AI models remember over a long conversation.',[['GitHub',g+'kaggle-benchmark-assets']]],
+['Galaxy rotation study','Code and data for a dark-matter fit of the galaxy NGC 2403.',[['GitHub',g+'galaxy-rotation-reproducibility']]],
+['Integrity Sentry Core','The early scanner that came before Sentry.',[['GitHub',g+'integrity-sentry-core']]]];
+document.getElementById('list').innerHTML=rows.map(([n,d,l])=>`<li><h3>${n}</h3><p>${d}</p>${l.map(([t,u])=>`<a href="${u}">${t}<span class="sr"> for ${n}</span></a>`).join('')}</li>`).join('')}
+</script>
 </body>
 </html>
