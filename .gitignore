@@ -22,3 +22,8 @@ core/sandbox/hsm_private_keys.json
 
 # Local-only outreach output (contains personal data; never commit)
 AETHER_OUTREACH/
+
+# Terraform variable files can hold keys and passwords; keep them local
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
