@@ -1,5 +1,5 @@
 # XORAS SANDBOX: LOCAL DOCKER TARGET [v1.0]
-FROM node:18-alpine
+FROM node:26.15.1-alpine
 
 WORKDIR /app
 
