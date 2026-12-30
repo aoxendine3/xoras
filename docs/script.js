@@ -246,7 +246,7 @@ document.addEventListener('DOMContentLoaded', () => {
             e.preventDefault();
             playTone(880, 0.2, 'sine');
             resultMsg.style.display = 'block';
-            resultMsg.textContent = '🔒 Cryptographic Handshake Initialized. Encrypted inquiry submitted to XORAS Systems LLC leadership.';
+            resultMsg.textContent = '🔒 Cryptographic Handshake Initialized. Encrypted inquiry submitted to XORAS Systems leadership.';
             contactForm.reset();
         });
     }
